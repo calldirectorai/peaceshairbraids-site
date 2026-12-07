@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://peaceshairbraids.com/vip/</loc>
+    <lastmod>2026-12-07T15:00:32.031Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://peaceshairbraids.com/terms/</loc>
+    <lastmod>2026-12-07T15:00:26.959Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://peaceshairbraids.com/styles/twists/</loc>
     <lastmod>2026-12-07T15:00:21.405Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -118,16 +128,6 @@
   <url>
     <loc>https://peaceshairbraids.com/</loc>
     <lastmod>2026-12-07T14:57:55.349Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://peaceshairbraids.com/terms/</loc>
-    <lastmod>2026-12-07T14:57:44.407Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://peaceshairbraids.com/vip/</loc>
-    <lastmod>2026-10-06T04:52:31.958Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
