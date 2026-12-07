@@ -50,7 +50,7 @@
     });
     var foot = el('p', 'muted', 'Starting prices and typical times. Abla confirms the final price before she starts. ');
     var c = el('a', null, 'Send a request'); c.href = '/contact/';
-    foot.appendChild(c); foot.appendChild(document.createTextNode(' or call (612) 707-5534.'));
+    foot.appendChild(c); foot.appendChild(document.createTextNode(' or call (612) 712-1121.'));
     wrap.appendChild(foot);
     out.appendChild(wrap);
     hd.focus();
