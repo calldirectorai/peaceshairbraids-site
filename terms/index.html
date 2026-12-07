@@ -14,13 +14,13 @@
 <!-- SEO Meta Tags -->
 <title>Terms of Service | Peace Hair Braids</title>
 <meta name="description" content="Terms for using the Peace Hair Braids website in Eagan, MN: how appointment requests work, starting prices and text and email updates." />
-<meta property="og:title" content="Terms of Service | Peace Hair Braids" />
-<meta property="og:description" content="Terms for using the Peace Hair Braids website in Eagan, MN: how appointment requests work, starting prices and text and email updates." />
+<meta property="og:title" content="Terms of Service | Peace Hair Braiding" />
+<meta property="og:description" content="Terms for using the Peace Hair Braiding website in Eagan, MN: how appointment requests work, starting prices and text and email updates." />
 <meta property="og:image" content="https://peaceshairbraids.com/img/og.jpg" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Terms of Service | Peace Hair Braids" />
-<meta name="twitter:description" content="Terms for using the Peace Hair Braids website in Eagan, MN: how appointment requests work, starting prices and text and email updates." />
+<meta name="twitter:title" content="Terms of Service | Peace Hair Braiding" />
+<meta name="twitter:description" content="Terms for using the Peace Hair Braiding website in Eagan, MN: how appointment requests work, starting prices and text and email updates." />
 <meta name="twitter:image" content="https://peaceshairbraids.com/img/og.jpg" />
 <!-- End SEO Meta Tags -->
 <script data-lp-token-hydrate>
@@ -224,7 +224,7 @@
       overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
       function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
       var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
-      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
       document.body.appendChild(overlay);
       var pBtn=document.getElementById('lp-pay-success-btn');
       if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
@@ -301,7 +301,7 @@
       overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
       function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
       var subTxt=successSubtext||'Thank you for your order.';
-      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
       document.body.appendChild(overlay);
       var cBtn=document.getElementById('lp-cart-success-btn');
       if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
@@ -317,13 +317,13 @@
 <nav class="nav" id="nav" aria-label="Main"><a href="/styles/">Styles</a><a href="/services/">Services</a><a href="/style-finder/">Style finder</a><a href="/gallery/">Gallery</a><a href="/reviews/">Reviews</a><a href="/first-visit/">First visit</a><a href="/journal/">Journal</a><a href="/contact/">Contact</a><a class="btn sm" href="https://booksy.com/en-us/1075038_peaces-hair-braids_braids-locs_115508_eagan" target="_blank" rel="noopener">Book on Booksy</a></nav>
 </div></header>
 <main id="main">
-<div class="wrap phead"><p class="crumbs"><a href="/">Home</a> / Terms of service</p><h1>Terms of service</h1><p class="muted">Last updated October 1, 2026</p></div><section class="sec" style="padding-top:0"><div class="wrap"><div class="prose"><h2>Using this website</h2><p>This website provides information about Peace Hair Braids and lets you request appointments. Prices shown are starting prices; the final price depends on length, size and detail and is confirmed by Abla before your service.</p><h2>Requests and bookings</h2><p>Sending a request form does not confirm an appointment. Your appointment is confirmed when Abla replies or when you book through Booksy.</p><h2>Text and email updates</h2><p>If you join the VIP list you agree to receive occasional text and email updates. Message and data rates may apply. Reply STOP to opt out at any time.</p><h2>Content</h2><p>Photos and text on this website belong to Peace Hair Braids. Please ask before reusing them.</p></div></div></section>
+<div class="wrap phead"><p class="crumbs"><a href="/">Home</a> / Terms of service</p><h1>Terms of service</h1><p class="muted">Last updated October 1, 2026</p></div><section class="sec" style="padding-top:0"><div class="wrap"><div class="prose"><h2>Using this website</h2><p>This website provides information about Peace Hair Braiding and lets you request appointments. Prices shown are starting prices; the final price depends on length, size and detail and is confirmed by Abla before your service.</p><h2>Requests and bookings</h2><p>Sending a request form does not confirm an appointment. Your appointment is confirmed when Abla replies or when you book through Booksy.</p><h2>Text and email updates</h2><p>If you join the VIP list you agree to receive occasional text and email updates. Message and data rates may apply. Reply STOP to opt out at any time.</p><h2>Content</h2><p>Photos and text on this website belong to Peace Hair Braiding. Please ask before reusing them.</p></div></div></section>
 </main>
 <footer class="ftr"><div class="wrap">
 <div class="fgrid">
 <div><a class="logo" href="/">Peace Hair Braids</a>
 <p>Hair braiding in Eagan, Minnesota, by Abla Tossou. Private suite inside Sola Salon Studios.</p>
-<p>4040 Eagan Outlets Pkwy, Suite #33<br>Eagan, MN 55122<br><a href="tel:+16127075534">(612) 707-5534</a></p>
+<p>4040 Eagan Outlets Pkwy, Suite #33<br>Eagan, MN 55122<br><a href="tel:+16127121121">(612) 712-1121</a></p>
 <p><a href="https://www.instagram.com/peacehairbraids/" rel="noopener">Instagram</a> &nbsp; <a href="https://www.tiktok.com/discover/peace-hair-braiding-eagan" rel="noopener">TikTok</a></p></div>
 <div><h3>Styles</h3><ul><li><a href="/styles/">All styles</a></li><li><a href="/styles/knotless-box-braids/">Knotless &amp; box braids</a></li><li><a href="/styles/fulani-braids/">Fulani braids</a></li><li><a href="/styles/cornrows-feed-in-braids/">Cornrows &amp; feed-in braids</a></li><li><a href="/styles/goddess-boho-braids/">Goddess &amp; boho braids</a></li><li><a href="/styles/twists/">Twists</a></li><li><a href="/styles/locs/">Locs</a></li><li><a href="/styles/kids-braids/">Kids&#x27; braids</a></li><li><a href="/styles/mens-braids/">Men&#x27;s braids</a></li></ul></div>
 <div><h3>Plan your visit</h3><ul>
@@ -333,16 +333,16 @@
 <div><label for="fvn">Name</label><input id="fvn" name="name" autocomplete="name" required></div>
 <div><label for="fvp">Phone</label><input id="fvp" name="phone" type="tel" autocomplete="tel" required></div>
 <div><label for="fve">Email (optional)</label><input id="fve" name="email" type="email" autocomplete="email"></div>
-<label class="check"><input type="checkbox" name="consent" value="yes" required> I agree to receive occasional texts and emails from Peace Hair Braids about new styles and specials. Message and data rates may apply. Reply STOP to opt out.</label>
+<label class="check"><input type="checkbox" name="consent" value="yes" required> I agree to receive occasional texts and emails from Peace Hair Braiding about new styles and specials. Message and data rates may apply. Reply STOP to opt out.</label>
 <button class="btn light" type="submit">Join the VIP list</button>
 <p class="fmsg" role="status" aria-live="polite"></p>
 </form></div>
 </div>
-<div class="fbase"><span>&copy; 2026 Peace Hair Braids. All rights reserved.</span>
+<div class="fbase"><span>&copy; 2026 Peace Hair Braiding. All rights reserved.</span>
 <span><a href="/privacy/">Privacy</a> &nbsp; <a href="/terms/">Terms</a> &nbsp; Website by <a href="https://calldirector.ai" rel="noopener">CallDirector AI</a></span></div>
 </div></footer>
-<div class="bar"><a class="btn" href="https://booksy.com/en-us/1075038_peaces-hair-braids_braids-locs_115508_eagan" target="_blank" rel="noopener">Book now</a><a class="btn ghost" href="tel:+16127075534">Call Abla</a></div>
-<script>window.PHB={"webhook": "https://app.calldirector.ai/api/webhooks/flow/6354/fdc75592913a4851551a0962fc519876e5e3a9ece831c0cf44abacb63ee431c2", "phone": "(612) 707-5534"};</script>
+<div class="bar"><a class="btn" href="https://booksy.com/en-us/1075038_peaces-hair-braids_braids-locs_115508_eagan" target="_blank" rel="noopener">Book now</a><a class="btn ghost" href="tel:+16127121121">Call the salon</a></div>
+<script>window.PHB={"webhook": "https://app.calldirector.ai/api/webhooks/flow/6354/fdc75592913a4851551a0962fc519876e5e3a9ece831c0cf44abacb63ee431c2", "phone": "(612) 712-1121"};</script>
 <script src="/script.js" defer></script>
 <script src="https://app.calldirector.ai/widget.js" data-widget="44739970" async></script>
 </body>
